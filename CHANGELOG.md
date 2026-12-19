@@ -1,5 +1,9 @@
 # Docker Template Fields
 
+## 2026.12.19
+
+- **The package no longer touches system folders.** Earlier releases also stored entries for `/usr`, `/usr/local`, `/usr/local/emhttp` and `/usr/local/emhttp/plugins`, owned by the build machine's user, so installing one changed who owns those folders on the server. The package now holds only the plugin's own folder, owned by root, and the build refuses to produce one that holds anything else. If an earlier version changed them on your server they stay that way until the next reboot, or run `chown root:root /usr /usr/local /usr/local/emhttp /usr/local/emhttp/plugins` once.
+
 ## 2026.11.24
 
 - **Rows can now be moved between "Show more settings" and the main list.** Drag a row's grip from one list into the other, or press the up or down arrow key at the end of a list to carry the row across (the other list has to be open). The row's Display is changed to match (Always or Advanced, keeping any "Hide Buttons" setting), so it is saved that way and stays put the next time you open the template. Before, a row could only move within the list it started in, so important rows that Unraid had placed under "Show more settings" were stuck there (reported by kintrupf).
