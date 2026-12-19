@@ -2,11 +2,11 @@
 <!DOCTYPE PLUGIN [
  <!ENTITY name "unraid-docker-template-fields">
  <!ENTITY author "joshmans">
- <!ENTITY version "2026.11.24">
+ <!ENTITY version "2026.12.19">
  <!ENTITY gitURL "https://github.com/joshmans/unraid-docker-template-fields">
  <!ENTITY pluginURL "&gitURL;/releases/download/&version;/&name;-&version;.txz">
  <!ENTITY plgURL "https://raw.githubusercontent.com/joshmans/unraid-docker-template-fields/main/unraid-docker-template-fields.plg">
- <!ENTITY sha256 "a72bdcb58e2cbcc2114e904af49b76755dcb0e06489f8df008dbf467fe38b8cc">
+ <!ENTITY sha256 "667decb49eeafab335181521ed77ac53eae5f23f40ba050d7a216443d277297a">
  <!ENTITY launch "Settings/TemplateFields">
 ]>
 
@@ -18,6 +18,10 @@ Drag to reorder the fields of a Docker template, and switch a field off without 
 
 <CHANGES><![CDATA[
 # Docker Template Fields
+
+## 2026.12.19
+
+- **The package no longer touches system folders.** Earlier releases also stored entries for `/usr`, `/usr/local`, `/usr/local/emhttp` and `/usr/local/emhttp/plugins`, owned by the build machine's user, so installing one changed who owns those folders on the server. The package now holds only the plugin's own folder, owned by root, and the build refuses to produce one that holds anything else. If an earlier version changed them on your server they stay that way until the next reboot, or run `chown root:root /usr /usr/local /usr/local/emhttp /usr/local/emhttp/plugins` once.
 
 ## 2026.11.24
 
