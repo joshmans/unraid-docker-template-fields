@@ -2,11 +2,11 @@
 <!DOCTYPE PLUGIN [
  <!ENTITY name "unraid-docker-template-fields">
  <!ENTITY author "joshmans">
- <!ENTITY version "2026.12.19">
+ <!ENTITY version "2026.12.28">
  <!ENTITY gitURL "https://github.com/joshmans/unraid-docker-template-fields">
  <!ENTITY pluginURL "&gitURL;/releases/download/&version;/&name;-&version;.txz">
  <!ENTITY plgURL "https://raw.githubusercontent.com/joshmans/unraid-docker-template-fields/main/unraid-docker-template-fields.plg">
- <!ENTITY sha256 "667decb49eeafab335181521ed77ac53eae5f23f40ba050d7a216443d277297a">
+ <!ENTITY sha256 "42c928e2de4380193ca82393f3ce3c38ef7ed48f72aa11c24701b4b7f2cf1206">
  <!ENTITY launch "Settings/TemplateFields">
 ]>
 
@@ -18,6 +18,10 @@ Drag to reorder the fields of a Docker template, and switch a field off without 
 
 <CHANGES><![CDATA[
 # Docker Template Fields
+
+## 2026.12.28
+
+- The Plugins page now shows the plugin as Docker Template Fields instead of unraid-docker-template-fields.
 
 ## 2026.12.19
 
